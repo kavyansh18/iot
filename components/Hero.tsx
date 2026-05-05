@@ -211,7 +211,7 @@ export function Hero() {
                 data and transmitting it via Wi-Fi.
               </p>
               <Link
-                href="https://wokwi.com/projects/463167095313019905"
+                href="https://wokwi.com/projects/463167500812119041"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex items-center rounded-full border border-indigo-400/50 bg-indigo-600/10 px-4 py-2 text-sm font-medium text-indigo-50 backdrop-blur hover:bg-indigo-600/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400"
